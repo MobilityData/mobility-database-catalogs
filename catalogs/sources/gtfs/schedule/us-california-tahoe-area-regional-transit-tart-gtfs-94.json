@@ -4,6 +4,7 @@
     "provider": "Tahoe Area Regional Transit (TART), North Lake Tahoe Express",
     "name": "Placer County",
     "is_official": "True",
+    "status": "deprecated",
     "features": [
         "fares-v1"
     ],
@@ -22,5 +23,11 @@
     "urls": {
         "direct_download": "http://data.trilliumtransit.com/gtfs/laketahoe-ca-us/laketahoe-ca-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-tahoe-area-regional-transit-tart-north-lake-tahoe-express-gtfs-94.zip?alt=media"
-    }
+    },
+    "redirect": [
+        {
+            "id": "3727",
+            "comment": " "
+        }
+    ]
 }

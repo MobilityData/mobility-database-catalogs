@@ -1,9 +1,10 @@
 {
     "mdb_source_id": 94,
     "data_type": "gtfs",
-    "provider": "Tahoe Area Regional Transit (TART)",
+    "provider": "Tahoe Area Regional Transit (TART), North Lake Tahoe Express",
     "name": "Placer County",
-    "feed_contact_email": "data@actionfigure.ai",
+    "is_official": "True",
+    "status": "deprecated",
     "features": [
         "fares-v1"
     ],
@@ -13,16 +14,20 @@
         "municipality": "Tahoe City",
         "bounding_box": {
             "minimum_latitude": 39.0575273,
-            "maximum_latitude": 39.330798,
-            "minimum_longitude": -120.2357083,
-            "maximum_longitude": -119.928881,
-            "extracted_on": "2026-12-01T11:36:50+00:00"
+            "maximum_latitude": 39.50729,
+            "minimum_longitude": -120.3888378,
+            "maximum_longitude": -119.775261,
+            "extracted_on": "2022-03-14T20:12:13+00:00"
         }
     },
     "urls": {
-        "direct_download": "https://feed.actionfigure.ai/tahoe-area-regional-transit.zip",
-        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-tahoe-area-regional-transit-tart-gtfs-94.zip?alt=media"
+        "direct_download": "http://data.trilliumtransit.com/gtfs/laketahoe-ca-us/laketahoe-ca-us.zip",
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-tahoe-area-regional-transit-tart-north-lake-tahoe-express-gtfs-94.zip?alt=media"
     },
-    "redirect": [],
-    "is_official": "True"
+    "redirect": [
+        {
+            "id": "3727",
+            "comment": " "
+        }
+    ]
 }

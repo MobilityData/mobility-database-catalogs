@@ -1,0 +1,28 @@
+{
+    "mdb_source_id": 3727,
+    "data_type": "gtfs",
+    "provider": "Tahoe Area Regional Transit (TART)",
+    "name": "Placer County",
+    "feed_contact_email": "data@actionfigure.ai",
+    "features": [
+        "fares-v1"
+    ],
+    "location": {
+        "country_code": "US",
+        "subdivision_name": "California",
+        "municipality": "Tahoe City",
+        "bounding_box": {
+            "minimum_latitude": 39.0575273,
+            "maximum_latitude": 39.330798,
+            "minimum_longitude": -120.2357083,
+            "maximum_longitude": -119.928881,
+            "extracted_on": "2026-12-01T11:36:50+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://feed.actionfigure.ai/tahoe-area-regional-transit.zip",
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-tahoe-area-regional-transit-tart-gtfs-3727.zip?alt=media"
+    },
+    "redirect": [],
+    "is_official": "True"
+}

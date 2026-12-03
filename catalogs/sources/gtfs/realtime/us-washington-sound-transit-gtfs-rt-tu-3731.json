@@ -1,0 +1,16 @@
+{
+    "mdb_source_id": 3731,
+    "data_type": "gtfs-rt",
+    "entity_type": [
+        "tu"
+    ],
+    "provider": "Sound Transit",
+    "static_reference": [
+        "3728"
+    ],
+    "urls": {
+        "direct_download": "https://feeds.soundtransit.org/trip_updates.pb",
+        "authentication_type": 0,
+        "license": "https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd/transit-data-terms-use"
+    }
+}

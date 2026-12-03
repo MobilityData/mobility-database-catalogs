@@ -1,0 +1,16 @@
+{
+    "mdb_source_id": 3730,
+    "data_type": "gtfs-rt",
+    "entity_type": [
+        "sa"
+    ],
+    "provider": "Sound Transit",
+    "static_reference": [
+        "3728"
+    ],
+    "urls": {
+        "direct_download": "https://s3.amazonaws.com/st-service-alerts-prod/alerts.pb",
+        "authentication_type": 0,
+        "license": "https://www.soundtransit.org/help-contacts/business-information/open-transit-data-otd/transit-data-terms-use"
+    }
+}

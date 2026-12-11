@@ -2,23 +2,29 @@
     "mdb_source_id": 295,
     "data_type": "gtfs",
     "provider": "Streamline",
-    "feed_contact_email": "info@streamlinebus.com",
+    "feed_contact_email": "support+test+streamlinetransit-mt-us@trilliumtransit.com",
+    "status": "deprecated",
     "location": {
         "country_code": "US",
         "subdivision_name": "Montana",
         "municipality": "Bozeman",
         "bounding_box": {
-            "minimum_latitude": 45.665298,
-            "maximum_latitude": 45.78377425902612,
-            "minimum_longitude": -111.185049,
-            "maximum_longitude": -111.009508,
-            "extracted_on": "2026-12-11T15:18:58+00:00"
+            "minimum_latitude": 45.6541275,
+            "maximum_latitude": 45.7826988079724,
+            "minimum_longitude": -111.184985360032,
+            "maximum_longitude": -110.571949822501,
+            "extracted_on": "2022-03-15T21:14:03+00:00"
         }
     },
     "urls": {
-        "direct_download": "https://ridestreamline.com/gtfs",
+        "direct_download": "http://data.trilliumtransit.com/gtfs/streamlinetransit-mt-us/streamlinetransit-mt-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-montana-streamline-gtfs-295.zip?alt=media"
     },
-    "redirect": []
+    "redirect": [
+        {
+            "id": "3735",
+            "comment": " "
+        }
+    ]
 }

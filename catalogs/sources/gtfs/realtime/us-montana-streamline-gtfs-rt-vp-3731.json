@@ -1,0 +1,15 @@
+{
+    "mdb_source_id": 3731,
+    "data_type": "gtfs-rt",
+    "entity_type": [
+        "vp"
+    ],
+    "provider": "Streamline",
+    "static_reference": [
+        "295"
+    ],
+    "urls": {
+        "direct_download": "https://ridestreamline.com/gtfs-rt/vehiclepositions",
+        "authentication_type": 0
+    }
+}

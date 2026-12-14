@@ -2,24 +2,30 @@
     "mdb_source_id": 344,
     "data_type": "gtfs",
     "provider": "StarMetro",
+    "is_official": "True",
     "feed_contact_email": "support+test+starmetro-fl-us@trilliumtransit.com",
+    "status": "deprecated",
     "location": {
         "country_code": "US",
         "subdivision_name": "Florida",
         "municipality": "Tallahassee",
         "bounding_box": {
-            "minimum_latitude": 30.375981,
-            "maximum_latitude": 30.543468,
-            "minimum_longitude": -84.364573,
-            "maximum_longitude": -84.202207,
-            "extracted_on": "2026-12-14T13:50:36+00:00"
+            "minimum_latitude": 30.376031971848,
+            "maximum_latitude": 30.54344948,
+            "minimum_longitude": -84.36447298,
+            "maximum_longitude": -84.20215136,
+            "extracted_on": "2022-03-15T21:16:38+00:00"
         }
     },
     "urls": {
-        "direct_download": "https://www.talgov.com/Uploads/Public/documents/starmetro/GTFS.zip",
+        "direct_download": "http://data.trilliumtransit.com/gtfs/starmetro-fl-us/starmetro-fl-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-florida-starmetro-gtfs-344.zip?alt=media"
     },
-    "redirect": [],
-    "is_official": "True"
+    "redirect": [
+        {
+            "id": "3736",
+            "comment": " "
+        }
+    ]
 }

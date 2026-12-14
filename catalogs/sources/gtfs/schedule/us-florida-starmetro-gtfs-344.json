@@ -4,6 +4,7 @@
     "provider": "StarMetro",
     "is_official": "True",
     "feed_contact_email": "support+test+starmetro-fl-us@trilliumtransit.com",
+    "status": "deprecated",
     "location": {
         "country_code": "US",
         "subdivision_name": "Florida",
@@ -21,5 +22,10 @@
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-florida-starmetro-gtfs-344.zip?alt=media"
     },
-    "redirect": []
+    "redirect": [
+        {
+            "id": "3736",
+            "comment": " "
+        }
+    ]
 }

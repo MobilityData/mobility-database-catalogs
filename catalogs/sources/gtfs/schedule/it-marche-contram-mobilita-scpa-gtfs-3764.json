@@ -1,0 +1,25 @@
+{
+    "mdb_source_id": 3764,
+    "data_type": "gtfs",
+    "provider": "Contram Mobilità s.c.p.a.",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Marche",
+        "bounding_box": {
+            "minimum_latitude": 42.56971,
+            "maximum_latitude": 43.618404,
+            "minimum_longitude": 12.388026,
+            "maximum_longitude": 13.737808,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/contram/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-marche-contram-mobilita-scpa-gtfs-3764.zip?alt=media",
+        "license": "https://proxy.busone.app/contram/readme"
+    },
+    "redirect": []
+}

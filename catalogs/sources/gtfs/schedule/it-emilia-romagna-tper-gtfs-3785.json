@@ -1,0 +1,25 @@
+{
+    "mdb_source_id": 3785,
+    "data_type": "gtfs",
+    "provider": "Trasporto Passeggeri Emilia-Romagna (TPER)",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Emilia-Romagna",
+        "bounding_box": {
+            "minimum_latitude": 44.091666,
+            "maximum_latitude": 45.061387,
+            "minimum_longitude": 10.795116,
+            "maximum_longitude": 12.349589,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/tper/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-emilia-romagna-tper-gtfs-3785.zip?alt=media",
+        "license": "https://proxy.busone.app/tper/readme"
+    },
+    "redirect": []
+}

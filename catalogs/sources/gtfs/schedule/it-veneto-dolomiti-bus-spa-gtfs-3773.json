@@ -1,0 +1,26 @@
+{
+    "mdb_source_id": 3773,
+    "data_type": "gtfs",
+    "provider": "Dolomiti Bus S.p.A.",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Veneto",
+        "municipality": "Belluno",
+        "bounding_box": {
+            "minimum_latitude": 45.437807,
+            "maximum_latitude": 46.734441,
+            "minimum_longitude": 11.701377,
+            "maximum_longitude": 12.721486,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/dolomitibus/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-veneto-dolomiti-bus-spa-gtfs-3773.zip?alt=media",
+        "license": "https://proxy.busone.app/dolomitibus/readme"
+    },
+    "redirect": []
+}

@@ -1,0 +1,25 @@
+{
+    "mdb_source_id": 3782,
+    "data_type": "gtfs",
+    "provider": "Regione Piemonte - TPL BIP",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Piemonte",
+        "bounding_box": {
+            "minimum_latitude": 43.87245,
+            "maximum_latitude": 46.376534,
+            "minimum_longitude": 6.70307,
+            "maximum_longitude": 9.176162,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/piemonte/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-piemonte-regione-piemonte-tpl-bip-gtfs-3782.zip?alt=media",
+        "license": "https://proxy.busone.app/piemonte/readme"
+    },
+    "redirect": []
+}

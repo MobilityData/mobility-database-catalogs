@@ -1,0 +1,26 @@
+{
+    "mdb_source_id": 3737,
+    "data_type": "gtfs",
+    "provider": "AMTS Catania S.p.A.",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Sicilia",
+        "municipality": "Catania",
+        "bounding_box": {
+            "minimum_latitude": 37.36567345,
+            "maximum_latitude": 37.59544691,
+            "minimum_longitude": 15.01528736,
+            "maximum_longitude": 15.15979742,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/amts/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-sicilia-amts-catania-spa-gtfs-3737.zip?alt=media",
+        "license": "https://proxy.busone.app/amts/readme"
+    },
+    "redirect": []
+}

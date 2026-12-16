@@ -1,0 +1,17 @@
+{
+    "mdb_source_id": 3769,
+    "data_type": "gtfs-rt",
+    "is_official": "False",
+    "entity_type": [
+        "vp"
+    ],
+    "provider": "CO.S.MO. Sicilia - BusOne",
+    "static_reference": [
+        "3767"
+    ],
+    "urls": {
+        "direct_download": "https://proxy.busone.app/cosmo/gtfs-rt/vehicle-positions.pb",
+        "authentication_type": 0,
+        "license": "https://proxy.busone.app/cosmo/readme"
+    }
+}

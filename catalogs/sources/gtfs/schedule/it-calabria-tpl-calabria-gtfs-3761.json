@@ -1,0 +1,25 @@
+{
+    "mdb_source_id": 3761,
+    "data_type": "gtfs",
+    "provider": "Regione Calabria (TPL Calabria)",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Calabria",
+        "bounding_box": {
+            "minimum_latitude": 37.919024,
+            "maximum_latitude": 40.21284,
+            "minimum_longitude": 15.634806,
+            "maximum_longitude": 17.129746,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/calabria/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-calabria-tpl-calabria-gtfs-3761.zip?alt=media",
+        "license": "https://proxy.busone.app/calabria/readme"
+    },
+    "redirect": []
+}

@@ -1,0 +1,26 @@
+{
+    "mdb_source_id": 3770,
+    "data_type": "gtfs",
+    "provider": "Consorzio Trasporti e Mobilità (CTM Cagliari)",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Regione Autonoma della Sardegna",
+        "municipality": "Cagliari",
+        "bounding_box": {
+            "minimum_latitude": 39.18688,
+            "maximum_latitude": 39.31074,
+            "minimum_longitude": 8.9633,
+            "maximum_longitude": 9.33212,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/ctm/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-sardegna-ctm-cagliari-gtfs-3770.zip?alt=media",
+        "license": "https://proxy.busone.app/ctm/readme"
+    },
+    "redirect": []
+}

@@ -1,0 +1,25 @@
+{
+    "mdb_source_id": 3743,
+    "data_type": "gtfs",
+    "provider": "SIT Vallée (SVAP, Arriva Italia, VITA)",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Valle d'Aosta",
+        "bounding_box": {
+            "minimum_latitude": 45.56712,
+            "maximum_latitude": 45.93352,
+            "minimum_longitude": 6.942867,
+            "maximum_longitude": 7.881709,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/aosta/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-valle-daosta-sit-vallee-gtfs-3743.zip?alt=media",
+        "license": "https://proxy.busone.app/aosta/readme"
+    },
+    "redirect": []
+}

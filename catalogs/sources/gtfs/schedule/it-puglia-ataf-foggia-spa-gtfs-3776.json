@@ -1,0 +1,26 @@
+{
+    "mdb_source_id": 3776,
+    "data_type": "gtfs",
+    "provider": "ATAF S.p.A. (Foggia)",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Puglia",
+        "municipality": "Foggia",
+        "bounding_box": {
+            "minimum_latitude": 41.336167,
+            "maximum_latitude": 41.658333,
+            "minimum_longitude": 15.4285,
+            "maximum_longitude": 15.710167,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/foggia/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-puglia-ataf-foggia-spa-gtfs-3776.zip?alt=media",
+        "license": "https://proxy.busone.app/foggia/readme"
+    },
+    "redirect": []
+}

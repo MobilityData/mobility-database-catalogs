@@ -1,0 +1,26 @@
+{
+    "mdb_source_id": 3752,
+    "data_type": "gtfs",
+    "provider": "Azienda Trasporti Verona (ATV)",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Veneto",
+        "municipality": "Verona",
+        "bounding_box": {
+            "minimum_latitude": 45.017197,
+            "maximum_latitude": 45.892029,
+            "minimum_longitude": 10.660099,
+            "maximum_longitude": 11.493365,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/atv/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-veneto-azienda-trasporti-verona-atv-gtfs-3752.zip?alt=media",
+        "license": "https://proxy.busone.app/atv/readme"
+    },
+    "redirect": []
+}

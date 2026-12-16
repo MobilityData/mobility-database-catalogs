@@ -1,0 +1,25 @@
+{
+    "mdb_source_id": 3746,
+    "data_type": "gtfs",
+    "provider": "Arriva Italia",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Lombardia",
+        "bounding_box": {
+            "minimum_latitude": 44.924013,
+            "maximum_latitude": 45.8919,
+            "minimum_longitude": 9.417698,
+            "maximum_longitude": 10.99076,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/arriva/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-lombardia-arriva-italia-gtfs-3746.zip?alt=media",
+        "license": "https://proxy.busone.app/arriva/readme"
+    },
+    "redirect": []
+}

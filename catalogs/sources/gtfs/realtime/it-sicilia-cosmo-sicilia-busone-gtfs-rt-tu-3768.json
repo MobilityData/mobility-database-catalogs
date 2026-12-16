@@ -1,0 +1,17 @@
+{
+    "mdb_source_id": 3768,
+    "data_type": "gtfs-rt",
+    "is_official": "False",
+    "entity_type": [
+        "tu"
+    ],
+    "provider": "CO.S.MO. Sicilia - BusOne",
+    "static_reference": [
+        "3767"
+    ],
+    "urls": {
+        "direct_download": "https://proxy.busone.app/cosmo/gtfs-rt/trip-updates.pb",
+        "authentication_type": 0,
+        "license": "https://proxy.busone.app/cosmo/readme"
+    }
+}

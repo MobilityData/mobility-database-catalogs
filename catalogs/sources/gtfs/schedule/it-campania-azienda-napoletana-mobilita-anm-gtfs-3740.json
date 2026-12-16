@@ -1,0 +1,26 @@
+{
+    "mdb_source_id": 3740,
+    "data_type": "gtfs",
+    "provider": "Azienda Napoletana Mobilità (ANM)",
+    "is_official": "False",
+    "name": "BusOne",
+    "location": {
+        "country_code": "IT",
+        "subdivision_name": "Campania",
+        "municipality": "Naples",
+        "bounding_box": {
+            "minimum_latitude": 40.7607976588519,
+            "maximum_latitude": 40.9515550355397,
+            "minimum_longitude": 14.1228713923268,
+            "maximum_longitude": 14.4310439311181,
+            "extracted_on": "2026-12-15T16:37:16+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://proxy.busone.app/anm/gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-campania-azienda-napoletana-mobilita-anm-gtfs-3740.zip?alt=media",
+        "license": "https://proxy.busone.app/anm/readme"
+    },
+    "redirect": []
+}

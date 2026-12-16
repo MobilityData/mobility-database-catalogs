@@ -1,15 +1,15 @@
 {
-    "mdb_source_id": 3738,
+    "mdb_source_id": 3793,
     "data_type": "gtfs-rt",
     "entity_type": [
-        "vp"
+        "tu"
     ],
     "provider": "StarMetro",
     "static_reference": [
         "3736"
     ],
     "urls": {
-        "direct_download": "http://167.75.254.5/TMGTFSRealTimeWebService/Vehicle/VehiclePositions.pb",
+        "direct_download": "http://167.75.254.5/TMGTFSRealTimeWebService/TripUpdate/TripUpdates.pb",
         "authentication_type": 0
     },
     "is_official": "True"

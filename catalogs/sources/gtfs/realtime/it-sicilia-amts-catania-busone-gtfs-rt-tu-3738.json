@@ -7,7 +7,7 @@
     ],
     "provider": "AMTS Catania - BusOne",
     "static_reference": [
-        "3737"
+        "3791"
     ],
     "urls": {
         "direct_download": "https://proxy.busone.app/amts/gtfs-rt/trip-updates.pb",

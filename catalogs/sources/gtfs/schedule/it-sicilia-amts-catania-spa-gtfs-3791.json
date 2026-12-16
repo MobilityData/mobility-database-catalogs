@@ -1,5 +1,5 @@
 {
-    "mdb_source_id": 3737,
+    "mdb_source_id": 3791,
     "data_type": "gtfs",
     "provider": "AMTS Catania S.p.A.",
     "is_official": "False",
@@ -19,7 +19,7 @@
     "urls": {
         "direct_download": "https://proxy.busone.app/amts/gtfs.zip",
         "authentication_type": 0,
-        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-sicilia-amts-catania-spa-gtfs-3737.zip?alt=media",
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-sicilia-amts-catania-spa-gtfs-3791.zip?alt=media",
         "license": "https://proxy.busone.app/amts/readme"
     },
     "redirect": []

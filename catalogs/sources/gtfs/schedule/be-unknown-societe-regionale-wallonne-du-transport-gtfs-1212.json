@@ -1,7 +1,7 @@
 {
     "mdb_source_id": 1212,
     "data_type": "gtfs",
-    "provider": "Soci\u00e9t\u00e9 R\u00e9gionale Wallonne du Transport",
+    "provider": "Société Régionale Wallonne du Transport",
     "name": "Transport En Commun (TEC)",
     "is_official": "True",
     "location": {

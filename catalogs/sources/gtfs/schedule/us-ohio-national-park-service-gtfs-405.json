@@ -18,7 +18,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://nationalparkservice.github.io/nps-gtfs/cuva/scenic-rail/gtfs.zip",
+        "direct_download": "https://nationalparkservice.github.io/nps-gtfs/cuva/scenic-rail/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-ohio-national-park-service-gtfs-405.zip?alt=media",
         "license": "https://creativecommons.org/publicdomain/zero/1.0/"
     }

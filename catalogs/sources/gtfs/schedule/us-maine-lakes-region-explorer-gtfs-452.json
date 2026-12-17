@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://trilliumtransit.com/transit_feeds/rtp-me-us/rtp-me-us.zip",
+        "direct_download": "https://trilliumtransit.com/transit_feeds/rtp-me-us/rtp-me-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-maine-lakes-region-explorer-gtfs-452.zip?alt=media"
     }
 }

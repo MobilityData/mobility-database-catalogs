@@ -21,7 +21,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/verdelynx-az-us/verdelynx-az-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/verdelynx-az-us/verdelynx-az-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-arizona-verde-lynx-gtfs-159.zip?alt=media"
     },

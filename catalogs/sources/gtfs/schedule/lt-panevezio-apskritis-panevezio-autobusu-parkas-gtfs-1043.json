@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.stops.lt/panevezys/panevezys/gtfs.zip",
+        "direct_download": "https://www.stops.lt/panevezys/panevezys/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lt-panevezio-apskritis-panevezio-autobusu-parkas-gtfs-1043.zip?alt=media"
     }
 }

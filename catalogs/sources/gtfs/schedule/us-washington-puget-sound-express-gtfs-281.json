@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://mjcaction.com/MJC_GTFS_Public/pse_google_transit.zip",
+        "direct_download": "https://mjcaction.com/MJC_GTFS_Public/pse_google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-washington-puget-sound-express-gtfs-281.zip?alt=media"
     }
 }

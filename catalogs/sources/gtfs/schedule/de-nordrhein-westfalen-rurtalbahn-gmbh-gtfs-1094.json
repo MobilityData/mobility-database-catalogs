@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://opendata.avv.de/current_GTFS/AVV_GTFS_mit_SPNV.zip",
+        "direct_download": "https://opendata.avv.de/current_GTFS/AVV_GTFS_mit_SPNV.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/de-nordrhein-westfalen-rurtalbahn-gmbh-gtfs-1094.zip?alt=media"
     }
 }

@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.cartgps.com/gtfs",
+        "direct_download": "https://www.cartgps.com/gtfs",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-oklahoma-campus-area-rapid-transit-cart-gtfs-182.zip?alt=media"
     },

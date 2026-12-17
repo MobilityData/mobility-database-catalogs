@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/qline-mi-us/qline-mi-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/qline-mi-us/qline-mi-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-michigan-qline-detroit-gtfs-802.zip?alt=media"
     }
 }

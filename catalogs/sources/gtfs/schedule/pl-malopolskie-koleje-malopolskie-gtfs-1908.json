@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://kolejemalopolskie.com.pl/rozklady_jazdy/kml-ska-gtfs.zip",
+        "direct_download": "https://kolejemalopolskie.com.pl/rozklady_jazdy/kml-ska-gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pl-malopolskie-koleje-malopolskie-gtfs-1908.zip?alt=media"
     }
 }

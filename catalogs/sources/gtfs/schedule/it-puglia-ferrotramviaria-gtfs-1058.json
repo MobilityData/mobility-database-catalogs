@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.ferrovienordbarese.it/download/?type=upload&id=786",
+        "direct_download": "https://www.ferrovienordbarese.it/download/?type=upload&id=786",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-puglia-ferrotramviaria-gtfs-1058.zip?alt=media"
     }
 }

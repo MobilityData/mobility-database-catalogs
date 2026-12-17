@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.metrobustransit.ca/google/google_transit.zip",
+        "direct_download": "https://www.metrobustransit.ca/google/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-newfoundland-metrobus-transit-gtfs-758.zip?alt=media",
         "license": "https://metrobus.com/gtfs.asp"
     }

@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.goldcoasttransit.org/images/GTFS/GTFS.zip",
+        "direct_download": "https://www.goldcoasttransit.org/images/GTFS/GTFS.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-gold-coast-transit-south-coast-area-transit-gtfs-32.zip?alt=media",
         "license": "http://www.goldcoasttransit.org/2-uncategorised/250-gtfs-data-download"
     }

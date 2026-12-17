@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://transit.sunmetro.net/google_transit/google_transit.zip",
+        "direct_download": "https://transit.sunmetro.net/google_transit/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-texas-sun-metro-gtfs-148.zip?alt=media"
     }
 }

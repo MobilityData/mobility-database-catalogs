@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.titsa.com/Google_transit.zip",
+        "direct_download": "https://www.titsa.com/Google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-canarias-transportes-interurbanos-de-tenerife-titsa-gtfs-787.zip?alt=media"
     }
 }

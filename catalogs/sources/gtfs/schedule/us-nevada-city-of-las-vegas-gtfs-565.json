@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/lasvegasloop-nv-us/lasvegasloop-nv-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/lasvegasloop-nv-us/lasvegasloop-nv-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-nevada-city-of-las-vegas-gtfs-565.zip?alt=media"
     }
 }

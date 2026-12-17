@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.metrotas.com.au/wp-content/uploads/transit/Hobart/google_transit.zip",
+        "direct_download": "https://www.metrotas.com.au/wp-content/uploads/transit/Hobart/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-tasmania-metrotas-hobart-gtfs-665.zip?alt=media"
     }
 }

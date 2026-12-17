@@ -18,7 +18,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://documents.atlantaregional.com/transitdata/gtfs_Atlantic.zip",
+        "direct_download": "https://documents.atlantaregional.com/transitdata/gtfs_Atlantic.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-georgia-atlantic-regional-commission-gtfs-357.zip?alt=media"
     }
 }

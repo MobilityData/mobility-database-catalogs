@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.ycipta.org/gtfs/google_transit.zip",
+        "direct_download": "https://www.ycipta.org/gtfs/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-arizona-yuma-county-intergovernmental-public-transportation-authority-ycipta-gtfs-17.zip?alt=media"
     }
 }

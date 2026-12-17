@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://developer.trimet.org/schedule/gtfs.zip",
+        "direct_download": "https://developer.trimet.org/schedule/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-oregon-trimet-portland-streetcar-gtfs-247.zip?alt=media"
     }
 }

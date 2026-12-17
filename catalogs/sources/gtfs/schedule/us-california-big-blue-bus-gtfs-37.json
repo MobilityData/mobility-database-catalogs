@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://gtfs.bigbluebus.com/current.zip",
+        "direct_download": "https://gtfs.bigbluebus.com/current.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-big-blue-bus-gtfs-37.zip?alt=media"
     }
 }

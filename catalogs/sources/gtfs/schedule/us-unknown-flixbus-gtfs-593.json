@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.ndovloket.nl/flixbus/flixbus-us.zip",
+        "direct_download": "https://data.ndovloket.nl/flixbus/flixbus-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-unknown-flixbus-gtfs-593.zip?alt=media"
     }
 }

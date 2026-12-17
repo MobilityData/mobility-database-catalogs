@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/redappletransit-nm-us/redappletransit-nm-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/redappletransit-nm-us/redappletransit-nm-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-new-mexico-red-apple-transit-gtfs-160.zip?alt=media"
     }
 }

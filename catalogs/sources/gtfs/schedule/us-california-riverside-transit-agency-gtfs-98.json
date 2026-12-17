@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.riversidetransit.com/google_transit.zip",
+        "direct_download": "https://www.riversidetransit.com/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-riverside-transit-agency-gtfs-98.zip?alt=media"
     }
 }

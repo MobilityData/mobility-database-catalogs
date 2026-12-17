@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/sagestage-ca-us/sagestage-ca-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/sagestage-ca-us/sagestage-ca-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-sage-stage-gtfs-113.zip?alt=media",
         "license": "http://sagestage.com/gtfs-data/"
     }

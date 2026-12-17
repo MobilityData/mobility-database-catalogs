@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.stops.lt/siauliai/siauliai/gtfs.zip",
+        "direct_download": "https://www.stops.lt/siauliai/siauliai/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lt-siauliu-apskritis-busturas-gtfs-1834.zip?alt=media"
     }
 }

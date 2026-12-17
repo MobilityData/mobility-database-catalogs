@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://dev.hsl.fi/gtfs/hsl.zip",
+        "direct_download": "https://dev.hsl.fi/gtfs/hsl.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/fi-uusimaa-helsingin-seudun-liikenne-hsl-gtfs-865.zip?alt=media",
         "license": "http://developer.reittiopas.fi/pages/en/home.php"
     }

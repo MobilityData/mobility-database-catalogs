@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://gtfs.pyrfekt.com/feeds/wieliczka_gtfs.zip",
+        "direct_download": "https://gtfs.pyrfekt.com/feeds/wieliczka_gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pl-malopolskie-wielicka-komunikacja-wewnatrzgminna-gtfs-1072.zip?alt=media",
         "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
     }

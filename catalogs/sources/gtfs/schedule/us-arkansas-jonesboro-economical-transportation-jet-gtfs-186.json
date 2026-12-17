@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.jonesboro.org/DocumentCenter/View/2432",
+        "direct_download": "https://www.jonesboro.org/DocumentCenter/View/2432",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-arkansas-jonesboro-economical-transportation-jet-gtfs-186.zip?alt=media"
     }
 }

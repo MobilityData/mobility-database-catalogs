@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.itsfactory.fi/journeys/files/gtfs/latest/gtfs_tampere.zip",
+        "direct_download": "https://data.itsfactory.fi/journeys/files/gtfs/latest/gtfs_tampere.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/fi-unknown-tampereen-joukkoliikenne-joli-gtfs-866.zip?alt=media"
     }
 }

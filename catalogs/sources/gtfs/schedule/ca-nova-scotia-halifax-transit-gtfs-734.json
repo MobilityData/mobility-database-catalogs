@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://gtfs.halifax.ca/static/google_transit.zip",
+        "direct_download": "https://gtfs.halifax.ca/static/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-nova-scotia-halifax-transit-gtfs-734.zip?alt=media",
         "license": "http://www.halifax.ca/opendata/OD_TermsOfUse.php"
     }

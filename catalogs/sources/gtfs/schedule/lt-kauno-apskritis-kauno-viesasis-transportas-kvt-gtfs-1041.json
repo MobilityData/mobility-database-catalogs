@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.stops.lt/kaunas/kaunas/gtfs.zip",
+        "direct_download": "https://www.stops.lt/kaunas/kaunas/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lt-kauno-apskritis-kauno-viesasis-transportas-kvt-gtfs-1041.zip?alt=media"
     }
 }

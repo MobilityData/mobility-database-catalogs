@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://trilliumtransit.com/transit_feeds/dentoncounty-tx-us/dentoncounty-tx-us.zip",
+        "direct_download": "https://trilliumtransit.com/transit_feeds/dentoncounty-tx-us/dentoncounty-tx-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-texas-denton-county-transportation-authority-dcta-gtfs-151.zip?alt=media"
     },

@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.stops.lt/klaipeda/klaipeda/gtfs.zip",
+        "direct_download": "https://www.stops.lt/klaipeda/klaipeda/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lt-klaipedos-apskritis-klaipeda-transport-gtfs-1042.zip?alt=media"
     }
 }

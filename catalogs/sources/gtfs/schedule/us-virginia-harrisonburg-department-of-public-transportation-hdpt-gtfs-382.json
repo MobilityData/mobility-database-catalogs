@@ -18,7 +18,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://harrisonburgva.gov/sites/default/files/Transit/files/gtfs/google_transit_Working%20%281%29.zip",
+        "direct_download": "https://harrisonburgva.gov/sites/default/files/Transit/files/gtfs/google_transit_Working%20%281%29.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-harrisonburg-department-of-public-transportation-hdpt-gtfs-382.zip?alt=media"
     }
 }

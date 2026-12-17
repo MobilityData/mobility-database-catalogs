@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://mountainline.syncromatics.com/gtfs",
+        "direct_download": "https://mountainline.syncromatics.com/gtfs",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-arizona-mountain-line-transit-gtfs-1979.zip?alt=media"
     }
 }

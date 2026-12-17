@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.miamidade.gov/transit/googletransit/current/google_transit.zip",
+        "direct_download": "https://www.miamidade.gov/transit/googletransit/current/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-florida-miami-dade-transit-gtfs-331.zip?alt=media"
     }
 }

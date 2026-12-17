@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.bt4uclassic.org/gtfs/google_transit.zip",
+        "direct_download": "https://www.bt4uclassic.org/gtfs/google_transit.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-blacksburg-transit-gtfs-1189.zip?alt=media"
     },

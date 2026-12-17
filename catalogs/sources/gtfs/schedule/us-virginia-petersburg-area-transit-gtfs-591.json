@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/petersburg-va-us/petersburg-va-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/petersburg-va-us/petersburg-va-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-petersburg-area-transit-gtfs-591.zip?alt=media"
     }
 }

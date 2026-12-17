@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/10-15transit-ia-us/10-15transit-ia-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/10-15transit-ia-us/10-15transit-ia-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-iowa-10-15-transit-gtfs-195.zip?alt=media"
     },

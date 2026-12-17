@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://connect.ridetherapid.org/InfoPoint/gtfs-zip.ashx",
+        "direct_download": "https://connect.ridetherapid.org/InfoPoint/gtfs-zip.ashx",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-michigan-the-rapid-gtfs-400.zip?alt=media"
     }
 }

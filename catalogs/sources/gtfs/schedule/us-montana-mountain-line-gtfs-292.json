@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.mountainline.com/files/MUTD_GTFS.zip",
+        "direct_download": "https://www.mountainline.com/files/MUTD_GTFS.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-montana-mountain-line-gtfs-292.zip?alt=media"
     }
 }

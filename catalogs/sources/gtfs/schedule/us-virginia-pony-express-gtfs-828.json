@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/ponyexpress-va-us/ponyexpress-va-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/ponyexpress-va-us/ponyexpress-va-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-pony-express-gtfs-828.zip?alt=media"
     }
 }

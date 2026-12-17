@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.cota.com/data/cota.gtfs.zip",
+        "direct_download": "https://www.cota.com/data/cota.gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-ohio-central-ohio-transit-authority-cota-gtfs-404.zip?alt=media",
         "license": "http://www.cota.com/data"
     }

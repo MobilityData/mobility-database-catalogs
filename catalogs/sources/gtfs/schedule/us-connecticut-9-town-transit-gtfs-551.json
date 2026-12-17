@@ -20,7 +20,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/ninetown-connecticut-us/ninetown-connecticut-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/ninetown-connecticut-us/ninetown-connecticut-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-connecticut-9-town-transit-gtfs-551.zip?alt=media"
     }
 }

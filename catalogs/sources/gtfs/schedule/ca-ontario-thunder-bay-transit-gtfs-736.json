@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://api.nextlift.ca/gtfs.zip",
+        "direct_download": "https://api.nextlift.ca/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-ontario-thunder-bay-transit-gtfs-736.zip?alt=media"
     }
 }

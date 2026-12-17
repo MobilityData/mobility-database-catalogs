@@ -1,7 +1,7 @@
 {
     "mdb_source_id": 893,
     "data_type": "gtfs",
-    "provider": "Azienda Napoletana Mobilità",
+    "provider": "Azienda Napoletana Mobilit\u00e0",
     "is_official": "True",
     "location": {
         "country_code": "IT",
@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.anm.it/google/google-transit.zip",
+        "direct_download": "https://www.anm.it/google/google-transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-campania-azienda-napoletana-mobilita-gtfs-893.zip?alt=media"
     }
 }

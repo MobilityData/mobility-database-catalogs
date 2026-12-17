@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.go-metro.com/uploads/GTFS/google_transit_info.zip",
+        "direct_download": "https://www.go-metro.com/uploads/GTFS/google_transit_info.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-ohio-cincinnati-metro-gtfs-307.zip?alt=media"
     }
 }

@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://ycta.connexionz.net/rtt/public/resource/gtfs.zip",
+        "direct_download": "https://ycta.connexionz.net/rtt/public/resource/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-oregon-yamhill-county-transit-area-gtfs-250.zip?alt=media"
     }
 }

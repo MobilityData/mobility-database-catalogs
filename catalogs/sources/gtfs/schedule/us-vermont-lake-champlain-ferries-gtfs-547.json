@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/lctferries-vt-us/lctferries-vt-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/lctferries-vt-us/lctferries-vt-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-vermont-lake-champlain-ferries-gtfs-547.zip?alt=media"
     }
 }

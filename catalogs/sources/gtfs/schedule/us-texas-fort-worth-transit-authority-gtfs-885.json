@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://sched.ridetm.org/gtfs/fwtatransitdata.zip",
+        "direct_download": "https://sched.ridetm.org/gtfs/fwtatransitdata.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-texas-fort-worth-transit-authority-gtfs-885.zip?alt=media",
         "license": "https://ridetrinitymetro.org/gtfs-data/"
     }

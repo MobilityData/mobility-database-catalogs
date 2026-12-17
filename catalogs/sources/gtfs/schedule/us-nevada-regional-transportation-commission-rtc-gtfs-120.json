@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/rtc-nv-us/rtc-nv-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/rtc-nv-us/rtc-nv-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-nevada-regional-transportation-commission-rtc-gtfs-120.zip?alt=media",
         "license": "https://www.rtcwashoe.com/terms-of-use/"
     }

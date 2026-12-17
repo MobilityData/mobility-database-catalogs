@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.transperth.wa.gov.au/TimetablePDFs/GoogleTransit/Production/google_transit.zip",
+        "direct_download": "https://www.transperth.wa.gov.au/TimetablePDFs/GoogleTransit/Production/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-western-australia-transcollie-gtfs-1086.zip?alt=media",
         "license": "https://www.transperth.wa.gov.au/About/Spatial-Data-Access"
     }

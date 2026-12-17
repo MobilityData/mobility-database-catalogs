@@ -14,7 +14,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.magellanoprogetti.it/atap/google_transit.zip",
+        "direct_download": "https://www.magellanoprogetti.it/atap/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-unknown-azienda-trasporti-automobilistici-pubblici-delle-province-di-biella-e-vercelli-atap-gtfs-854.zip?alt=media"
     }
 }

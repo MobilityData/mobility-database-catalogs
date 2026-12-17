@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.stops.lt/druskininkai/druskininkai/gtfs.zip",
+        "direct_download": "https://www.stops.lt/druskininkai/druskininkai/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lt-alytaus-apskritis-kautra-gtfs-1040.zip?alt=media"
     }
 }

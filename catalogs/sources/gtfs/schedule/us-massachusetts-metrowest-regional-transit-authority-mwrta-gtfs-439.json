@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://vc.mwrta.com/gtfs/google_transit.zip",
+        "direct_download": "https://vc.mwrta.com/gtfs/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-massachusetts-metrowest-regional-transit-authority-mwrta-gtfs-439.zip?alt=media"
     }
 }

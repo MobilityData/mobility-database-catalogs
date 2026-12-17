@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://oregon-gtfs.trilliumtransit.com/gtfs_data/point-or-us/point-or-us.zip",
+        "direct_download": "https://oregon-gtfs.trilliumtransit.com/gtfs_data/point-or-us/point-or-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-oregon-oregon-department-of-transportation-gtfs-800.zip?alt=media",
         "license": "https://oregon-gtfs.trilliumtransit.com"
     }

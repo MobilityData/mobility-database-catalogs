@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://metrolinx.tmix.se/gtfs/gtfs-milton.zip",
+        "direct_download": "https://metrolinx.tmix.se/gtfs/gtfs-milton.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-ontario-milton-transit-gtfs-759.zip?alt=media",
         "license": "https://discover-milton.hub.arcgis.com/pages/disclaimer-and-terms-of-use"
     }

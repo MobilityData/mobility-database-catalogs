@@ -1,7 +1,7 @@
 {
     "mdb_source_id": 2094,
     "data_type": "gtfs",
-    "provider": "Zarząd Dróg i Zieleni Gdynia (ZKM Gdynia)",
+    "provider": "Zarz\u0105d Dr\u00f3g i Zieleni Gdynia (ZKM Gdynia)",
     "is_official": "True",
     "location": {
         "country_code": "PL",
@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://api.zdiz.gdynia.pl/pt/gtfs.zip",
+        "direct_download": "https://api.zdiz.gdynia.pl/pt/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pl-pomorskie-zarzad-drog-i-zieleni-gdynia-zkm-gdynia-gtfs-2094.zip?alt=media",
         "license": "http://www.opendefinition.org/licenses/cc-by"
     },

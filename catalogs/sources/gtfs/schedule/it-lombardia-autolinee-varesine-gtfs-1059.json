@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.ctpi.it/Google_Transit/google_transit.zip",
+        "direct_download": "https://www.ctpi.it/Google_Transit/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-lombardia-autolinee-varesine-gtfs-1059.zip?alt=media"
     }
 }

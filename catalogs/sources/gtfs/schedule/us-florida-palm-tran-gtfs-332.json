@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.palmtran.org/feed/google_transit.zip",
+        "direct_download": "https://www.palmtran.org/feed/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-florida-palm-tran-gtfs-332.zip?alt=media"
     }
 }

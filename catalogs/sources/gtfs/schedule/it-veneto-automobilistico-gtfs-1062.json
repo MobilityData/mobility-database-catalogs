@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://actv.avmspa.it/sites/default/files/attachments/opendata/automobilistico/actv_aut.zip",
+        "direct_download": "https://actv.avmspa.it/sites/default/files/attachments/opendata/automobilistico/actv_aut.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-veneto-automobilistico-gtfs-1062.zip?alt=media"
     }
 }

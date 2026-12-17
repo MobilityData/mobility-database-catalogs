@@ -20,7 +20,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/lassen-ca-us/lassen-ca-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/lassen-ca-us/lassen-ca-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-lassen-rural-bus-lrb-gtfs-118.zip?alt=media"
     }
 }

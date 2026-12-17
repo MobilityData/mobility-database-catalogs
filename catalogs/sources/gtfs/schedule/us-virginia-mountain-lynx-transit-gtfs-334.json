@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/districtthree-va-us/districtthree-va-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/districtthree-va-us/districtthree-va-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-mountain-lynx-transit-gtfs-334.zip?alt=media"
     },

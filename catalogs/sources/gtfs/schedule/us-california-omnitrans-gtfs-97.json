@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.omnitrans.org/google/google_transit.zip",
+        "direct_download": "https://www.omnitrans.org/google/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-omnitrans-gtfs-97.zip?alt=media"
     }
 }

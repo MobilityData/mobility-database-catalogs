@@ -20,7 +20,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/thebus-vt-us/thebus-vt-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/thebus-vt-us/thebus-vt-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-vermont-marble-valley-regional-transit-district-mvrtd-gtfs-430.zip?alt=media"
     },

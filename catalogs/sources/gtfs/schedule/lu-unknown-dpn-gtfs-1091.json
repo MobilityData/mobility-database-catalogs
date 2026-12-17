@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://openov.lu/data/gtfs/gtfs-openov-lu.zip",
+        "direct_download": "https://openov.lu/data/gtfs/gtfs-openov-lu.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lu-unknown-dpn-gtfs-1091.zip?alt=media",
         "license": "http://openov.lu/data/gtfs/LICENSE.TXT"
     }

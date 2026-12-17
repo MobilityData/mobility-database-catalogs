@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://actv.avmspa.it/sites/default/files/attachments/opendata/navigazione/actv_nav.zip",
+        "direct_download": "https://actv.avmspa.it/sites/default/files/attachments/opendata/navigazione/actv_nav.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-veneto-navigazione-gtfs-1063.zip?alt=media",
         "license": "https://actv.avmspa.it/it/content/catalogo-dei-dati-metadati-e-banche-dati-actv"
     }

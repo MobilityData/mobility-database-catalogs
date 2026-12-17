@@ -5,7 +5,7 @@
     "status": "deprecated",
     "location": {
         "country_code": "CZ",
-        "subdivision_name": "Praha, Hlavn\u00ed m\u011bsto",
+        "subdivision_name": "Praha, Hlavní město",
         "bounding_box": {
             "minimum_latitude": 49.007848,
             "maximum_latitude": 50.951224,

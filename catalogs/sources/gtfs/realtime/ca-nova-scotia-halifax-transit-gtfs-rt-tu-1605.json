@@ -9,7 +9,7 @@
         "734"
     ],
     "urls": {
-        "direct_download": "http://gtfs.halifax.ca/realtime/TripUpdate/TripUpdates.pb",
+        "direct_download": "https://gtfs.halifax.ca/realtime/TripUpdate/TripUpdates.pb",
         "authentication_type": 0,
         "license": "http://www.halifax.ca/opendata/transit.php"
     }

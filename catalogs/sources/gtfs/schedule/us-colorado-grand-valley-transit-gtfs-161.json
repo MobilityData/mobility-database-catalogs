@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://emap.mesacounty.us/datadownload/Google_Transit_Feed/google_transit.zip",
+        "direct_download": "https://emap.mesacounty.us/datadownload/Google_Transit_Feed/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-colorado-grand-valley-transit-gtfs-161.zip?alt=media"
     }
 }

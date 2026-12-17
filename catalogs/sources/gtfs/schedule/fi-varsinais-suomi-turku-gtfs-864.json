@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.foli.fi/gtfs/gtfs.zip",
+        "direct_download": "https://data.foli.fi/gtfs/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/fi-varsinais-suomi-turku-gtfs-864.zip?alt=media"
     }
 }

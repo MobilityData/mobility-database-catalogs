@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.stops.lt/vilnius/vilnius/gtfs.zip",
+        "direct_download": "https://www.stops.lt/vilnius/vilnius/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lt-vilniaus-apskritis-vilnius-transport-gtfs-1044.zip?alt=media"
     }
 }

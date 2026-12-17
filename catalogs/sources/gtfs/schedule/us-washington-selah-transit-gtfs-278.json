@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://trilliumtransit.com/transit_feeds/selah-wa-us/selah-wa-us.zip",
+        "direct_download": "https://trilliumtransit.com/transit_feeds/selah-wa-us/selah-wa-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-washington-selah-transit-gtfs-278.zip?alt=media"
     }
 }

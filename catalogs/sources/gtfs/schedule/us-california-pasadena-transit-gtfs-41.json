@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://rt.pasadenatransit.net/rtt/public/utility/gtfs.aspx",
+        "direct_download": "https://rt.pasadenatransit.net/rtt/public/utility/gtfs.aspx",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-pasadena-transit-gtfs-41.zip?alt=media",
         "license": "https://www.cityofpasadena.net/pasadena-transit/real-time-applications/"
     }

@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://slo.connexionz.net/rtt/public/resource/gtfs.zip",
+        "direct_download": "https://slo.connexionz.net/rtt/public/resource/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-san-luis-obispo-regional-transit-authority-slorta-gtfs-43.zip?alt=media"
     }
 }

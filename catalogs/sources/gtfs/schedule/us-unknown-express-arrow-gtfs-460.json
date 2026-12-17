@@ -14,7 +14,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://mjcaction.com/MJC_GTFS_Public/expressarrow_google_transit.zip",
+        "direct_download": "https://mjcaction.com/MJC_GTFS_Public/expressarrow_google_transit.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-unknown-express-arrow-gtfs-460.zip?alt=media"
     },

@@ -9,7 +9,7 @@
         "734"
     ],
     "urls": {
-        "direct_download": "http://gtfs.halifax.ca/realtime/Vehicle/VehiclePositions.pb",
+        "direct_download": "https://gtfs.halifax.ca/realtime/Vehicle/VehiclePositions.pb",
         "authentication_type": 0,
         "license": "http://www.halifax.ca/opendata/transit.php"
     }

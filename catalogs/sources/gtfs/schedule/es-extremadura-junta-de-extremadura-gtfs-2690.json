@@ -14,7 +14,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://ideex.es/Geoportal/files/gtfs/Gtfs_Ex.zip",
+        "direct_download": "https://ideex.es/Geoportal/files/gtfs/Gtfs_Ex.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-extremadura-junta-de-extremadura-gtfs-2690.zip?alt=media"
     },
     "feed_contact_email": "jose.pinero@gpex.es",

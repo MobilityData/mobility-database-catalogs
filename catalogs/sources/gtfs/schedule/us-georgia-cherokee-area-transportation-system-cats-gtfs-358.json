@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://documents.atlantaregional.com/transitdata/gtfs_CATS.zip",
+        "direct_download": "https://documents.atlantaregional.com/transitdata/gtfs_CATS.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-georgia-cherokee-area-transportation-system-cats-gtfs-358.zip?alt=media"
     }
 }

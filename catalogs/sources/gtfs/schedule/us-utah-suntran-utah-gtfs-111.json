@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.fivecounty.utah.gov/transit/google_transit.zip",
+        "direct_download": "https://www.fivecounty.utah.gov/transit/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-utah-suntran-utah-gtfs-111.zip?alt=media"
     }
 }

@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/masoncity-ia-us/masoncity-ia-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/masoncity-ia-us/masoncity-ia-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-iowa-mason-city-public-transit-gtfs-204.zip?alt=media"
     }
 }

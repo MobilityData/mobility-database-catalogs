@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/lakecounty-oh-us/lakecounty-oh-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/lakecounty-oh-us/lakecounty-oh-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-ohio-laketran-gtfs-410.zip?alt=media"
     }
 }

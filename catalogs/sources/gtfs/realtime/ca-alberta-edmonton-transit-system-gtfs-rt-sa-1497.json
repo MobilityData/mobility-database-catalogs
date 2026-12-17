@@ -10,7 +10,7 @@
         "714"
     ],
     "urls": {
-        "direct_download": "http://gtfs.edmonton.ca/TMGTFSRealTimeWebService/Alert/Alerts.pb",
+        "direct_download": "https://gtfs.edmonton.ca/TMGTFSRealTimeWebService/Alert/Alerts.pb",
         "authentication_type": 0,
         "license": "https://www.edmonton.ca/transportation/Web-version2.1-OpenDataAgreement.pdf"
     }

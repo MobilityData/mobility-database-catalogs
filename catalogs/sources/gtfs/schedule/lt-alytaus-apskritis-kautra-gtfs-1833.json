@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.stops.lt/alytus/alytus/gtfs.zip",
+        "direct_download": "https://www.stops.lt/alytus/alytus/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/lt-alytaus-apskritis-kautra-gtfs-1833.zip?alt=media"
     }
 }

@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://web.mta.info/developers/data/nyct/subway/google_transit.zip",
+        "direct_download": "https://web.mta.info/developers/data/nyct/subway/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-new-york-mta-new-york-city-transit-mta-gtfs-516.zip?alt=media"
     }
 }

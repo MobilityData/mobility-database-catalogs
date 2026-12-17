@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.vitoria-gasteiz.org/we001/http/vgTransit/google_transit.zip",
+        "direct_download": "https://www.vitoria-gasteiz.org/we001/http/vgTransit/google_transit.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-alava-tuvisa-euskotran-gtfs-797.zip?alt=media",
         "license": "https://www.vitoria-gasteiz.org/wb021/was/contenidoAction.do?idioma=es&uid=app_j34_0021"

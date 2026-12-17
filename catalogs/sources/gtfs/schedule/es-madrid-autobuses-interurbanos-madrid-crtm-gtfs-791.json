@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://crtm.maps.arcgis.com/sharing/rest/content/items/885399f83408473c8d815e40c5e702b7/data",
+        "direct_download": "https://crtm.maps.arcgis.com/sharing/rest/content/items/885399f83408473c8d815e40c5e702b7/data",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-madrid-autobuses-interurbanos-madrid-crtm-gtfs-791.zip?alt=media",
         "license": "http://www.crtm.es/licencia-de-uso"
     }

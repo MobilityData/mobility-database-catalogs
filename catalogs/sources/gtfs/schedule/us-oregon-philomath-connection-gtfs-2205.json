@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.corvallistransit.com/rtt/public/resource/gtfs_PC.zip",
+        "direct_download": "https://www.corvallistransit.com/rtt/public/resource/gtfs_PC.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-oregon-philomath-connection-gtfs-2205.zip?alt=media"
     },

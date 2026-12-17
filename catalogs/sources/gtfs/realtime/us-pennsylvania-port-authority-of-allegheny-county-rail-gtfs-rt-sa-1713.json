@@ -10,7 +10,7 @@
         "409"
     ],
     "urls": {
-        "direct_download": "http://truetime.portauthority.org/gtfsrt-train/alerts",
+        "direct_download": "https://truetime.portauthority.org/gtfsrt-train/alerts",
         "authentication_type": 0,
         "license": "https://www.portauthority.org/business-center/developer-resources/developer-license-agreement/"
     }

@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://gtfs.ovapi.nl/gtfs-nl.zip",
+        "direct_download": "https://gtfs.ovapi.nl/gtfs-nl.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/nl-unknown-allgo-keolis-gtfs-1077.zip?alt=media"
     }
 }

@@ -9,7 +9,7 @@
         "37"
     ],
     "urls": {
-        "direct_download": "http://gtfs.bigbluebus.com/vehiclepositions.bin",
+        "direct_download": "https://gtfs.bigbluebus.com/vehiclepositions.bin",
         "authentication_type": 0,
         "license": "http://gtfs.bigbluebus.com/"
     }

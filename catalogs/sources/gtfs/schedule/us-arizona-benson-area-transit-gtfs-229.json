@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/benson-az-us/benson-az-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/benson-az-us/benson-az-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-arizona-benson-area-transit-gtfs-229.zip?alt=media"
     },

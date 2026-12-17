@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/asheville-nc-us/asheville-nc-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/asheville-nc-us/asheville-nc-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-north-carolina-asheville-rides-transit-gtfs-903.zip?alt=media"
     },

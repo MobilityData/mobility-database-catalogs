@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/sandiashuttle-nm-us/sandiashuttle-nm-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/sandiashuttle-nm-us/sandiashuttle-nm-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-new-mexico-sandia-shuttle-gtfs-167.zip?alt=media"
     }
 }

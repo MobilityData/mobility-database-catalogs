@@ -9,7 +9,7 @@
         "736"
     ],
     "urls": {
-        "direct_download": "http://api.nextlift.ca/gtfs-realtime/alerts.pb",
+        "direct_download": "https://api.nextlift.ca/gtfs-realtime/alerts.pb",
         "authentication_type": 0
     }
 }

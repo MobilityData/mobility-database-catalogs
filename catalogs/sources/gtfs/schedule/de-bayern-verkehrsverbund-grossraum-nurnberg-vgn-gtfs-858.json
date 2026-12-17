@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.vgn.de/opendata/GTFS.zip",
+        "direct_download": "https://www.vgn.de/opendata/GTFS.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/de-bayern-verkehrsverbund-grossraum-nurnberg-vgn-gtfs-858.zip?alt=media"
     }
 }

@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/riovista-ca-us/riovista-ca-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/riovista-ca-us/riovista-ca-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-rio-vista-delta-breeze-gtfs-81.zip?alt=media"
     }
 }

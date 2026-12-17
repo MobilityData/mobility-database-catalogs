@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.yolobus.com/GTFS/google_transit.zip",
+        "direct_download": "https://www.yolobus.com/GTFS/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-yolo-county-transportation-district-gtfs-1295.zip?alt=media"
     }
 }

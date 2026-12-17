@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://metrostlouis.org/Transit/google_transit.zip",
+        "direct_download": "https://metrostlouis.org/Transit/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-missouri-metro-st-louis-gtfs-190.zip?alt=media"
     }
 }

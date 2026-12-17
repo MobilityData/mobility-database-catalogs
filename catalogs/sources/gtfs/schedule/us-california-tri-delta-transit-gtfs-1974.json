@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://api.511.org/transit/datafeeds?operator_id=3D",
+        "direct_download": "https://api.511.org/transit/datafeeds?operator_id=3D",
         "authentication_type": 1,
         "authentication_info": "https://511.org/open-data/token",
         "api_key_parameter_name": "api_key",

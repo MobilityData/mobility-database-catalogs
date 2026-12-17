@@ -17,7 +17,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/keywest-fl-us/keywest-fl-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/keywest-fl-us/keywest-fl-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-florida-key-west-transit-gtfs-322.zip?alt=media"
     },

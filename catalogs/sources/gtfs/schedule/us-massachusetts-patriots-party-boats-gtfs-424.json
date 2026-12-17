@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/patriotpartyboats-ma-us/patriotpartyboats-ma-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/patriotpartyboats-ma-us/patriotpartyboats-ma-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-massachusetts-patriots-party-boats-gtfs-424.zip?alt=media"
     }
 }

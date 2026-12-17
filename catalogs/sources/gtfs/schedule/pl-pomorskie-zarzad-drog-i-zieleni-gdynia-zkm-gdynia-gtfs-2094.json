@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://api.zdiz.gdynia.pl/pt/gtfs.zip",
+        "direct_download": "https://api.zdiz.gdynia.pl/pt/gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pl-pomorskie-zarzad-drog-i-zieleni-gdynia-zkm-gdynia-gtfs-2094.zip?alt=media",
         "license": "http://www.opendefinition.org/licenses/cc-by"
     },

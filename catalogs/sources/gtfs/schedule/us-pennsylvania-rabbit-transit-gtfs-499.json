@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.rabbittransit.org/infopoint/gtfs/google_transit.zip",
+        "direct_download": "https://www.rabbittransit.org/infopoint/gtfs/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-pennsylvania-rabbit-transit-gtfs-499.zip?alt=media"
     }
 }

@@ -9,7 +9,7 @@
         "1332"
     ],
     "urls": {
-        "direct_download": "http://max.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Tripupdate",
+        "direct_download": "https://max.availtec.com/InfoPoint/GTFS-Realtime.ashx?Type=Tripupdate",
         "authentication_type": 0
     }
 }

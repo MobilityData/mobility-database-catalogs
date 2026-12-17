@@ -12,7 +12,7 @@
         "1077"
     ],
     "urls": {
-        "direct_download": "http://gtfs.ovapi.nl/nl/tripUpdates.pb",
+        "direct_download": "https://gtfs.ovapi.nl/nl/tripUpdates.pb",
         "authentication_type": 0,
         "license": "https://old.datahub.io/dataset/gtfs-nl"
     }

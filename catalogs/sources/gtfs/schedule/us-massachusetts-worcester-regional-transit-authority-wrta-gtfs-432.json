@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/wrta-ma-us/wrta-ma-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/wrta-ma-us/wrta-ma-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-massachusetts-worcester-regional-transit-authority-wrta-gtfs-432.zip?alt=media",
         "license": "https://www.massdot.state.ma.us/Portals/0/docs/developers/develop_license_agree.pdf"
     }

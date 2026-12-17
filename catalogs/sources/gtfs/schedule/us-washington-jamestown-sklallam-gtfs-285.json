@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://mjcaction.com/MJC_GTFS_Public/sevencedars_google_transit.zip",
+        "direct_download": "https://mjcaction.com/MJC_GTFS_Public/sevencedars_google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-washington-jamestown-sklallam-gtfs-285.zip?alt=media"
     }
 }

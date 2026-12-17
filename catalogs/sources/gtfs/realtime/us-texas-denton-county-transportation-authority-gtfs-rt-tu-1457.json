@@ -9,7 +9,7 @@
         "151"
     ],
     "urls": {
-        "direct_download": "http://api.transitime.org/api/v1/key/dca04420/agency/dcta/command/gtfs-rt/tripUpdates?format=bin",
+        "direct_download": "https://api.transitime.org/api/v1/key/dca04420/agency/dcta/command/gtfs-rt/tripUpdates?format=bin",
         "authentication_type": 0,
         "license": "https://www.dcta.net/resources/open-data"
     }

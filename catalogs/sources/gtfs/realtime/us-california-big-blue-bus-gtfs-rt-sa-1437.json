@@ -9,7 +9,7 @@
         "37"
     ],
     "urls": {
-        "direct_download": "http://gtfs.bigbluebus.com/alerts.bin",
+        "direct_download": "https://gtfs.bigbluebus.com/alerts.bin",
         "authentication_type": 0,
         "license": "http://gtfs.bigbluebus.com/"
     }

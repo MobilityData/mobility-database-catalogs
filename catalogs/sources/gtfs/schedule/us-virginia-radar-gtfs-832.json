@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/radar-va-us/radar-va-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/radar-va-us/radar-va-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-radar-gtfs-832.zip?alt=media"
     }
 }

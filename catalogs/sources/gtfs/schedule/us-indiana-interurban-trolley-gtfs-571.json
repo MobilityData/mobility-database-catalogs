@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://macog.com/google/google_transit.zip",
+        "direct_download": "https://macog.com/google/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-indiana-interurban-trolley-gtfs-571.zip?alt=media"
     }
 }

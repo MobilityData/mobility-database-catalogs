@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/sanmiguel-co-us/sanmiguel-co-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/sanmiguel-co-us/sanmiguel-co-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-colorado-san-miguel-authority-for-regional-transportation-smart-gtfs-811.zip?alt=media"
     }
 }

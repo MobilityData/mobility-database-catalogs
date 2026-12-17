@@ -9,7 +9,7 @@
         "2212"
     ],
     "urls": {
-        "direct_download": "http://gtfs.emtmalaga.es/GTFSRTapi/api/alert",
+        "direct_download": "https://gtfs.emtmalaga.es/GTFSRTapi/api/alert",
         "authentication_type": 0
     }
 }

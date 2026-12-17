@@ -9,7 +9,7 @@
         "515"
     ],
     "urls": {
-        "direct_download": "http://nycferry.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/tripupdate",
+        "direct_download": "https://nycferry.connexionz.net/rtt/public/utility/gtfsrealtime.aspx/tripupdate",
         "authentication_type": 0,
         "license": "https://www.ferry.nyc/developer-tools/"
     }

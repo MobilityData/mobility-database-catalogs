@@ -9,7 +9,7 @@
         "572"
     ],
     "urls": {
-        "direct_download": "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/maderactc-ca-us/service_alerts.proto",
+        "direct_download": "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/maderactc-ca-us/service_alerts.proto",
         "authentication_type": 0
     }
 }

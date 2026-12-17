@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://kbadmin.vot.pl/gtfs/kombus.zip",
+        "direct_download": "https://kbadmin.vot.pl/gtfs/kombus.zip",
         "license": "https://www.kombus.pl/deweloperzy/specyfikacja-i-gtfs/",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/pl-wielkopolska-kornik-kombus-gtfs-2689.zip?alt=media"
     },

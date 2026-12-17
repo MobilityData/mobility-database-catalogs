@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://metrolinx.tmix.se/gtfs/gtfs-cornwall.zip",
+        "direct_download": "https://metrolinx.tmix.se/gtfs/gtfs-cornwall.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-ontario-cornwall-transit-gtfs-718.zip?alt=media"
     }
 }

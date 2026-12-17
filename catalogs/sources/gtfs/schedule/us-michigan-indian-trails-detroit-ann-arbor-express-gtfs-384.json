@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/indiantrails-mi-us/indiantrails-mi-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/indiantrails-mi-us/indiantrails-mi-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-michigan-indian-trails-detroit-ann-arbor-express-gtfs-384.zip?alt=media"
     }
 }

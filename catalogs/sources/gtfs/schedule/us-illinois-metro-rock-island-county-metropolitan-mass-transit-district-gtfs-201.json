@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.gogreenmetro.com/latest/google_transit.zip",
+        "direct_download": "https://www.gogreenmetro.com/latest/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-illinois-metro-rock-island-county-metropolitan-mass-transit-district-gtfs-201.zip?alt=media"
     }
 }

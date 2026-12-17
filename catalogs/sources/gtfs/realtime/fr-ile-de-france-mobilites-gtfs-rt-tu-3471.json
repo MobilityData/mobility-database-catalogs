@@ -7,7 +7,7 @@
     ],
     "provider": "Île-de-France Mobilités",
     "urls": {
-        "direct_download": "http://gtfsidfm.clarifygdps.com/gtfs-rt-trips-idfm",
+        "direct_download": "https://gtfsidfm.clarifygdps.com/gtfs-rt-trips-idfm",
         "authentication_type": 0
     },
     "redirect": []

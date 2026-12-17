@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/michiganflyer-mi-us/michiganflyer-mi-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/michiganflyer-mi-us/michiganflyer-mi-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-michigan-michigan-flyer-gtfs-413.zip?alt=media"
     }
 }

@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://srv.mvta.com/InfoPoint/GTFS-Zip.ashx",
+        "direct_download": "https://srv.mvta.com/InfoPoint/GTFS-Zip.ashx",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-minnesota-minnesota-valley-transit-authority-mvta-gtfs-206.zip?alt=media"
     }
 }

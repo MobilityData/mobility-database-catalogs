@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://download.vrsinfo.de/gtfs/google_transit.zip",
+        "direct_download": "https://download.vrsinfo.de/gtfs/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/de-bayern-verkehrsverbund-rhein-sieg-gtfs-778.zip?alt=media",
         "license": "https://www.vrs.de/fahren/fahrplanauskunft/opendata-/-openservice"
     }

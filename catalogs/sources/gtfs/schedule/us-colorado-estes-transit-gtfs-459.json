@@ -19,6 +19,12 @@
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-colorado-estes-transit-gtfs-459.zip?alt=media"
     },
-    "redirect": [],
-    "is_seasonal": "True"
+    "redirect": [
+        {
+            "id": "mdb-177",
+            "comment": "Replaced by mdb-177 which uses HTTPS"
+        }
+    ],
+    "is_seasonal": "True",
+    "status": "deprecated"
 }

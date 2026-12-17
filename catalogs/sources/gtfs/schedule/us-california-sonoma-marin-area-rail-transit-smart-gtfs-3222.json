@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://api.511.org/transit/datafeeds?operator_id=SA",
+        "direct_download": "https://api.511.org/transit/datafeeds?operator_id=SA",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-sonoma-marin-area-rail-transit-smart-gtfs-3222.zip?alt=media",
         "authentication_type": 1,
         "authentication_info": "https://511.org/open-data/token",

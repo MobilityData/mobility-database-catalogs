@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://mobilitas.biokom.hu/gtfs",
+        "direct_download": "https://mobilitas.biokom.hu/gtfs",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/hu-pecs-biokom-gtfs-861.zip?alt=media"
     }
 }

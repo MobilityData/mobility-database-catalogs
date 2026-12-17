@@ -11,7 +11,7 @@
         "3151"
     ],
     "urls": {
-        "direct_download": "http://webapps.regionofwaterloo.ca/api/grt-routes/api/vehiclepositions",
+        "direct_download": "https://webapps.regionofwaterloo.ca/api/grt-routes/api/vehiclepositions",
         "authentication_type": 0,
         "license": "https://www.regionofwaterloo.ca/en/regional-government/open-data.aspx"
     }

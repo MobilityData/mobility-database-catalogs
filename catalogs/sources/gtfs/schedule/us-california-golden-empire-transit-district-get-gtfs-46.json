@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://eta.getbus.org/rtt/public/utility/gtfs.aspx",
+        "direct_download": "https://eta.getbus.org/rtt/public/utility/gtfs.aspx",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-golden-empire-transit-district-get-gtfs-46.zip?alt=media"
     }
 }

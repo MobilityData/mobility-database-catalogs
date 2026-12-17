@@ -20,7 +20,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/jeffersoncounty-mo-us/jeffersoncounty-mo-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/jeffersoncounty-mo-us/jeffersoncounty-mo-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-missouri-jeffco-express-gtfs-189.zip?alt=media"
     }
 }

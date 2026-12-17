@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip",
+        "direct_download": "https://opendata.toronto.ca/toronto.transit.commission/ttc-routes-and-schedules/OpenData_TTC_Schedules.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/ca-ontario-toronto-transit-commission-gtfs-732.zip?alt=media",
         "license": "https://open.toronto.ca/dataset/ttc-routes-and-schedules/"
     }

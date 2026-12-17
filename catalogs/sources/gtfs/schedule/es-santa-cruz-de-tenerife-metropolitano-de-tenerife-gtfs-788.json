@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://metrotenerife.com/transit/google_transit.zip",
+        "direct_download": "https://metrotenerife.com/transit/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/es-santa-cruz-de-tenerife-metropolitano-de-tenerife-gtfs-788.zip?alt=media"
     }
 }

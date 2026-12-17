@@ -9,7 +9,7 @@
         "190"
     ],
     "urls": {
-        "direct_download": "http://www.metrostlouis.org/RealTimeData/StlRealTimeTrips.pb",
+        "direct_download": "https://www.metrostlouis.org/RealTimeData/StlRealTimeTrips.pb",
         "authentication_type": 0,
         "license": "https://www.metrostlouis.org/developer-resources/"
     }

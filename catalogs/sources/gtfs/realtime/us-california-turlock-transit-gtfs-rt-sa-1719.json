@@ -9,7 +9,7 @@
         "619"
     ],
     "urls": {
-        "direct_download": "http://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/turlock-ca-us/service_alerts.proto",
+        "direct_download": "https://gtfs-realtime.trilliumtransit.com/gtfs-realtime/feed/turlock-ca-us/service_alerts.proto",
         "authentication_type": 2,
         "authentication_info": "https://goswift.ly/realtime-api-key",
         "api_key_parameter_name": "authorization",

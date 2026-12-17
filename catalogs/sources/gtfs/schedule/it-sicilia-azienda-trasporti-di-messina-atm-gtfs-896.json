@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.atm.messina.it/atm_feed_gtfs/atm_feed_gtfs.zip",
+        "direct_download": "https://www.atm.messina.it/atm_feed_gtfs/atm_feed_gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-sicilia-azienda-trasporti-di-messina-atm-gtfs-896.zip?alt=media"
     }
 }

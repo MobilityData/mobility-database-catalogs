@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.metrotas.com.au/wp-content/uploads/transit/Launceston/google_transit.zip",
+        "direct_download": "https://www.metrotas.com.au/wp-content/uploads/transit/Launceston/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/au-tasmania-metrotas-launceston-gtfs-682.zip?alt=media"
     }
 }

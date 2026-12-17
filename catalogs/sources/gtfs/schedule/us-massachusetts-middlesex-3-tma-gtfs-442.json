@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/middlesex-ma-us/middlesex-ma-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/middlesex-ma-us/middlesex-ma-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-massachusetts-middlesex-3-tma-gtfs-442.zip?alt=media"
     }
 }

@@ -20,7 +20,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://sbmtd.gov/google_transit/feed.zip",
+        "direct_download": "https://sbmtd.gov/google_transit/feed.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-california-santa-barbara-metropolitan-transit-district-mtd-gtfs-1246.zip?alt=media"
     },

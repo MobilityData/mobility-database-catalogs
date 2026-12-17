@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/blackstone-va-us/blackstone-va-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/blackstone-va-us/blackstone-va-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-virginia-blackstone-area-bus-service-gtfs-235.zip?alt=media"
     },

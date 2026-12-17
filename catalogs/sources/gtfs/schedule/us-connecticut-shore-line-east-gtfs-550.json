@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://www.shorelineeast.com/google_transit.zip",
+        "direct_download": "https://www.shorelineeast.com/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-connecticut-shore-line-east-gtfs-550.zip?alt=media",
         "license": "http://www.cttransit.com/about/developers/gtfsdata/"
     }

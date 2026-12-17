@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/capeann-ma-us/capeann-ma-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/capeann-ma-us/capeann-ma-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-massachusetts-cape-ann-transportation-authority-cata-gtfs-447.zip?alt=media"
     },

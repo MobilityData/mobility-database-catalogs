@@ -16,7 +16,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://dati.comune.lecce.it/trasporti/gtfs/google_transit.zip",
+        "direct_download": "https://dati.comune.lecce.it/trasporti/gtfs/google_transit.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/it-puglia-societa-gestione-multipla-sgm-gtfs-1066.zip?alt=media",
         "license": "http://creativecommons.org/licenses/by/4.0/deed.it"
     }

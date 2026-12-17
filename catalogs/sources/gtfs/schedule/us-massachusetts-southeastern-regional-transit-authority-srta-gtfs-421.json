@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://data.trilliumtransit.com/gtfs/srta-ma-us/srta-ma-us.zip",
+        "direct_download": "https://data.trilliumtransit.com/gtfs/srta-ma-us/srta-ma-us.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-massachusetts-southeastern-regional-transit-authority-srta-gtfs-421.zip?alt=media"
     }
 }

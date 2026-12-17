@@ -15,7 +15,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://feed.gobrightline.com/bl_gtfs.zip",
+        "direct_download": "https://feed.gobrightline.com/bl_gtfs.zip",
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-florida-brightline-trains-llc-gtfs-1126.zip?alt=media"
     }
 }

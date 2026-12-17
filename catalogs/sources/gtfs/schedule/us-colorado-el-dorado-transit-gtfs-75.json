@@ -19,9 +19,15 @@
         }
     },
     "urls": {
-        "direct_download": "https://data.trilliumtransit.com/gtfs/eldoradotransit-ca-us/eldoradotransit-ca-us.zip",
+        "direct_download": "http://data.trilliumtransit.com/gtfs/eldoradotransit-ca-us/eldoradotransit-ca-us.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-colorado-el-dorado-transit-gtfs-75.zip?alt=media"
     },
-    "redirect": []
+    "redirect": [
+        {
+            "id": "mdb-2135",
+            "comment": "Replaced by mdb-2135 which uses HTTPS"
+        }
+    ],
+    "status": "deprecated"
 }

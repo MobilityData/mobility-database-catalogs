@@ -34,7 +34,7 @@ def has_at_least_2_rows(zip_file, extension_file_name):
 
 
 def has_at_least_4_rows(zip_file, extension_file_name):
-    has_at_least_n_rows(zip_file, extension_file_name, 4)
+    return has_at_least_n_rows(zip_file, extension_file_name, 4)
 
 
 def has_at_least_n_rows(zip_file, extension_file_name, n_rows):

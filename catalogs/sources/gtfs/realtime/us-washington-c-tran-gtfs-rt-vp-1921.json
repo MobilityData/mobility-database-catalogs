@@ -10,7 +10,7 @@
         "258"
     ],
     "urls": {
-        "direct_download": "http://gtfs-rt.c-tran.org/gtfsrealtime/VehiclePostions",
+        "direct_download": "https://gtfs-rt.c-tran.org/gtfsrealtime/VehiclePostions",
         "license": "https://c-tran.com/about-c-tran/business/c-tran-gtfs-data"
     }
 }

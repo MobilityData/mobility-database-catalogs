@@ -9,7 +9,7 @@
         "349"
     ],
     "urls": {
-        "direct_download": "http://realtimevotran.availtec.com/infopoint/GTFS-Realtime.ashx?&Type=TripUpdate",
+        "direct_download": "https://realtimevotran.availtec.com/infopoint/GTFS-Realtime.ashx?&Type=TripUpdate",
         "authentication_type": 0,
         "license": "http://www.votran.org/about-us/data.stml"
     }

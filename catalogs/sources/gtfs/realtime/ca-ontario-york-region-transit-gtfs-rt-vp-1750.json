@@ -9,7 +9,7 @@
         "728"
     ],
     "urls": {
-        "direct_download": "http://rtu.york.ca/gtfsrealtime/VehiclePositions",
+        "direct_download": "https://rtu.york.ca/gtfsrealtime/VehiclePositions",
         "authentication_type": 0
     }
 }

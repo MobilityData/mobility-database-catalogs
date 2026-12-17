@@ -9,7 +9,7 @@
         "521"
     ],
     "urls": {
-        "direct_download": "http://nicebus.com/downloads/gtfs/NYC_NICE.proto",
+        "direct_download": "https://nicebus.com/downloads/gtfs/NYC_NICE.proto",
         "authentication_type": 0
     }
 }

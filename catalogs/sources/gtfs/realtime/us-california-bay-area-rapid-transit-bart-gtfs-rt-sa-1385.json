@@ -10,7 +10,7 @@
         "53"
     ],
     "urls": {
-        "direct_download": "http://api.bart.gov/gtfsrt/alerts.aspx",
+        "direct_download": "https://api.bart.gov/gtfsrt/alerts.aspx",
         "authentication_type": 0
     }
 }

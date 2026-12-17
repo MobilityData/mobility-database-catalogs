@@ -10,7 +10,7 @@
         "54"
     ],
     "urls": {
-        "direct_download": "http://api.511.org/transit/vehiclepositions?agency=CT",
+        "direct_download": "https://api.511.org/transit/vehiclepositions?agency=CT",
         "authentication_type": 1,
         "authentication_info": "https://511.org/open-data/token",
         "api_key_parameter_name": "api_key",

@@ -9,7 +9,7 @@
         "258"
     ],
     "urls": {
-        "direct_download": "http://gtfs-rt.c-tran.org/gtfsrealtime/TripUpdates",
+        "direct_download": "https://gtfs-rt.c-tran.org/gtfsrealtime/TripUpdates",
         "license": "https://c-tran.com/about-c-tran/business/c-tran-gtfs-data"
     }
 }

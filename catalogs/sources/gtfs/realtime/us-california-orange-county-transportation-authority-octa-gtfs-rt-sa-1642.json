@@ -9,7 +9,7 @@
         "15"
     ],
     "urls": {
-        "direct_download": "http://api.octa.net/GTFSRealTime/protoBuf/servicealerts.aspx",
+        "direct_download": "https://api.octa.net/GTFSRealTime/protoBuf/servicealerts.aspx",
         "authentication_type": 0,
         "license": "http://www.octa.net/News-and-Resources/Open-Data/Overview/"
     }

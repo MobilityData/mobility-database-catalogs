@@ -9,7 +9,7 @@
         "478"
     ],
     "urls": {
-        "direct_download": "http://www.vre.org/gtfs-realtime/TripUpdateFeed",
+        "direct_download": "https://www.vre.org/gtfs-realtime/TripUpdateFeed",
         "authentication_type": 0
     }
 }

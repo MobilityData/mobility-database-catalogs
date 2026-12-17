@@ -9,7 +9,7 @@
         "724"
     ],
     "urls": {
-        "direct_download": "http://opendata.burlington.ca/gtfs-rt/GTFS_VehiclePositions.pb",
+        "direct_download": "https://opendata.burlington.ca/gtfs-rt/GTFS_VehiclePositions.pb",
         "authentication_type": 0
     }
 }

@@ -10,7 +10,7 @@
         "1091"
     ],
     "urls": {
-        "direct_download": "http://openov.lu/gtfs-rt/tripUpdates.pb",
+        "direct_download": "https://openov.lu/gtfs-rt/tripUpdates.pb",
         "authentication_type": 0
     }
 }

@@ -13,7 +13,7 @@
     ],
     "note": "This source includes Vehicle Position, Trip Updates and Service Alerts entities under the same feed.",
     "urls": {
-        "direct_download": "http://files.transport.act.gov.au/feeds/lightrail.pb",
+        "direct_download": "https://files.transport.act.gov.au/feeds/lightrail.pb",
         "authentication_type": 0,
         "license": "https://creativecommons.org/licenses/by/4.0/legalcode"
     }

@@ -9,7 +9,7 @@
         "41"
     ],
     "urls": {
-        "direct_download": "http://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/alert",
+        "direct_download": "https://rt.pasadenatransit.net/rtt/public/utility/gtfsrealtime.aspx/alert",
         "authentication_type": 0
     }
 }

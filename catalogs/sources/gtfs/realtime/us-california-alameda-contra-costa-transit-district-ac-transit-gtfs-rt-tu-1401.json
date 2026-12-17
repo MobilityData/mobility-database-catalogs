@@ -10,7 +10,7 @@
         "2455"
     ],
     "urls": {
-        "direct_download": "http://api.actransit.org/transit/gtfsrt/tripupdates",
+        "direct_download": "https://api.actransit.org/transit/gtfsrt/tripupdates",
         "authentication_type": 1,
         "authentication_info": "https://api.actransit.org/transit/Account/Register",
         "api_key_parameter_name": "token",

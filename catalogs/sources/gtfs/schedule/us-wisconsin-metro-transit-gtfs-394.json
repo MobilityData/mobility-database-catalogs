@@ -19,7 +19,7 @@
         }
     },
     "urls": {
-        "direct_download": "http://transitdata.cityofmadison.com/GTFS/mmt_gtfs.zip",
+        "direct_download": "https://transitdata.cityofmadison.com/GTFS/mmt_gtfs.zip",
         "authentication_type": 0,
         "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/us-wisconsin-metro-transit-gtfs-394.zip?alt=media"
     },

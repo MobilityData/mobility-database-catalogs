@@ -1,6 +1,7 @@
 {
     "mdb_source_id": 3731,
     "data_type": "gtfs-rt",
+    "is_official": true,
     "entity_type": [
         "tu"
     ],

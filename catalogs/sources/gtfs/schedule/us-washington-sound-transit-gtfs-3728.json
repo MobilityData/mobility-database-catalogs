@@ -2,7 +2,7 @@
     "mdb_source_id": 3728,
     "data_type": "gtfs",
     "provider": "Sound Transit",
-    "is_official": true,
+    "is_official": "True",
     "feed_contact_email": "open_transit_data@soundtransit.org",
     "location": {
         "country_code": "US",

@@ -1,0 +1,26 @@
+{
+    "mdb_source_id": 3795,
+    "data_type": "gtfs",
+    "provider": "yupiao.info",
+    "is_official": "False",
+    "name": "China Railway passenger trains (unofficial, nationwide)",
+    "location": {
+        "country_code": "CN",
+        "bounding_box": {
+            "minimum_latitude": 18.04717,
+            "maximum_latitude": 52.98659,
+            "minimum_longitude": 75.97429,
+            "maximum_longitude": 134.39348,
+            "extracted_on": "2026-12-20T23:34:20+00:00"
+        }
+    },
+    "urls": {
+        "direct_download": "https://github.com/scatwang/china-railway-gtfs/releases/latest/download/railmap-gtfs.zip",
+        "authentication_type": 0,
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cn-unknown-yupiaoinfo-gtfs-3795.zip?alt=media",
+        "license": "https://github.com/scatwang/china-railway-gtfs/blob/main/LICENSE"
+    },
+    "status": "active",
+    "is_producer_url_unstable": "False",
+    "redirect": []
+}

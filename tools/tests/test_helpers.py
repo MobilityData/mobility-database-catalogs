@@ -1,4 +1,6 @@
-from unittest import TestCase, skip
+import os
+from tempfile import TemporaryDirectory
+from unittest import TestCase
 from unittest.mock import patch, Mock
 
 import pandas as pd
@@ -21,6 +23,7 @@ from tools.helpers import (
     STOP_LON,
     to_json,
     from_json,
+    to_csv,
     normalize,
     download_dataset,
 )
@@ -390,9 +393,27 @@ class TestInOutFunctions(TestCase):
         mock_open.assert_called_once()
         mock_json.assert_called_once()
 
-    @skip
-    def test_to_csv(self):
-        raise NotImplementedError
+    def test_to_csv_with_columns(self):
+        test_catalog = [{"a": 1, "nested": {"b": 2, "c": 3}}]
+        with TemporaryDirectory() as tmp_dir:
+            csv_path = os.path.join(tmp_dir, "catalog.csv")
+            under_test = to_csv(
+                path=csv_path, catalog=test_catalog, columns=["a", "nested.b"]
+            )
+            self.assertIsNone(under_test)
+            with open(csv_path, "r") as fp:
+                lines = fp.read().splitlines()
+        self.assertEqual(lines, ["a,nested.b", "1,2"])
+
+    def test_to_csv_without_columns(self):
+        test_catalog = [{"a": 1, "nested": {"b": 2, "c": 3}}]
+        with TemporaryDirectory() as tmp_dir:
+            csv_path = os.path.join(tmp_dir, "catalog.csv")
+            under_test = to_csv(path=csv_path, catalog=test_catalog, columns=None)
+            self.assertIsNone(under_test)
+            with open(csv_path, "r") as fp:
+                lines = fp.read().splitlines()
+        self.assertEqual(lines, ["a,nested.b,nested.c", "1,2,3"])
 
     @patch("tools.helpers.open")
     @patch("tools.helpers.uuid.uuid4")

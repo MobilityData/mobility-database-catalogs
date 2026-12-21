@@ -7,7 +7,7 @@
     "provider": "Guelph Transit",
     "is_official": "True",
     "static_reference": [
-        "tld-408"
+        "mdb-3140"
     ],
     "urls": {
         "direct_download": "https://glphprdtmgtfs.glphtrpcloud.com/tmgtfsrealtimewebservice/vehicle/vehiclepositions.pb",

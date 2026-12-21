@@ -1,5 +1,5 @@
 {
-    "mdb_source_id": 3795,
+    "mdb_source_id": 3796,
     "data_type": "gtfs",
     "provider": "yupiao.info",
     "is_official": "False",
@@ -17,7 +17,7 @@
     "urls": {
         "direct_download": "https://github.com/scatwang/china-railway-gtfs/releases/latest/download/railmap-gtfs.zip",
         "authentication_type": 0,
-        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cn-unknown-yupiaoinfo-gtfs-3795.zip?alt=media",
+        "latest": "https://storage.googleapis.com/storage/v1/b/mdb-latest/o/cn-unknown-yupiaoinfo-gtfs-3796.zip?alt=media",
         "license": "https://github.com/scatwang/china-railway-gtfs/blob/main/LICENSE"
     },
     "status": "active",
